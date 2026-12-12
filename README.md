@@ -2,6 +2,9 @@
 
 A console-based Rock Paper Scissors game built with vanilla JavaScript. Players compete against the computer over 5 rounds directly in the browser console.
 
+## Live Demo
+[View the live site here](https://priyanshu-wq-ux.github.io/rock-paper-scissors/)
+
 ## Features
 - **5-Round Gameplay:** Tracks human and computer scores across five consecutive rounds and announces an overall winner.
 - **Input Validation:** Handles case-insensitive inputs (e.g., `rock`, `ROCK`, `RocK`), trims whitespace, and re-prompts on invalid entries.
